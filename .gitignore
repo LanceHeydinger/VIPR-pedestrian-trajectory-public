@@ -1,0 +1,8 @@
+__pycache__/
+*.pt
+*.mp4
+data/
+MOT17/
+runs/
+*.json
+!demo/*.mp4
